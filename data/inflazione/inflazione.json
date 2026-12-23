@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-23",
  "hicp": {
   "serie": "HICP area euro senza tabacchi, prime pubblicazioni",
   "base": "2025=100",
@@ -171,8 +171,8 @@
   }
  },
  "estr": {
-  "valore": 0.02445,
-  "data": "2026-12-21",
+  "valore": 0.024460000000000003,
+  "data": "2026-12-22",
   "fonte": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=10&format=csvdata"
  },
  "titoli": {
@@ -465,156 +465,154 @@
    ],
    "godimento": "2026-06-23",
    "scadenza": "2031-06-23",
-   "irBase": 102.23333,
+   "irBase": 105.08065,
    "isinMef": "IT0005713539",
-   "baseDal": "2026-06-23"
+   "baseDal": "2026-12-23"
   }
  },
  "controlli": {
   "hicp_media_2025": 100.0,
   "foi_media_2025": "non verificabile: la fonte non ha i 12 mesi del 2025 in base 2025",
   "ci": {
-   "giorno": "2026-12-22",
+   "giorno": "2026-12-23",
    "righe": [
     {
      "isin": "IT0003745541",
-     "ci": "1.59916",
-     "mef": "1.59916",
+     "ci": "1.59940",
+     "mef": "1.59940",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0004545890",
-     "ci": "1.45341",
-     "mef": "1.45341",
+     "ci": "1.45363",
+     "mef": "1.45363",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005138828",
-     "ci": "1.33626",
-     "mef": "1.33626",
+     "ci": "1.33646",
+     "mef": "1.33646",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005246134",
-     "ci": "1.33593",
-     "mef": "1.33593",
+     "ci": "1.33613",
+     "mef": "1.33613",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005387052",
-     "ci": "1.29466",
-     "mef": "1.29466",
+     "ci": "1.29485",
+     "mef": "1.29485",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005436701",
-     "ci": "1.28268",
-     "mef": "1.28268",
+     "ci": "1.28287",
+     "mef": "1.28287",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005482994",
-     "ci": "1.24352",
-     "mef": "1.24352",
+     "ci": "1.24371",
+     "mef": "1.24371",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005543803",
-     "ci": "1.10973",
-     "mef": "1.10973",
+     "ci": "1.10990",
+     "mef": "1.10990",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005547812",
-     "ci": "1.10386",
-     "mef": "1.10386",
+     "ci": "1.10403",
+     "mef": "1.10403",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005588881",
-     "ci": "1.08222",
-     "mef": "1.08222",
+     "ci": "1.08239",
+     "mef": "1.08239",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005647273",
-     "ci": "1.06272",
-     "mef": "1.06272",
+     "ci": "1.06288",
+     "mef": "1.06288",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005657348",
-     "ci": "1.04659",
-     "mef": "1.04659",
+     "ci": "1.04675",
+     "mef": "1.04675",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005706293",
-     "ci": "1.04072",
-     "mef": "1.04072",
+     "ci": "1.04088",
+     "mef": "1.04088",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005725160",
-     "ci": "1.01481",
-     "mef": "1.01481",
+     "ci": "1.01497",
+     "mef": "1.01497",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005388175",
-     "ci": "1.01373",
-     "mef": "1.01373",
+     "ci": "1.01407",
+     "mef": "1.01407",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005497000",
-     "ci": "1.02583",
-     "mef": "1.02583",
+     "ci": "1.02618",
+     "mef": "1.02618",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005517195",
-     "ci": "1.00889",
-     "mef": "1.00889",
+     "ci": "1.00923",
+     "mef": "1.00923",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005532723",
-     "ci": "1.02055",
-     "mef": "1.02055",
+     "ci": "1.02089",
+     "mef": "1.02089",
      "diff": 0.0,
      "esito": "ok"
     },
     {
      "isin": "IT0005648255",
-     "ci": "1.00612",
-     "mef": "1.00612",
+     "ci": "1.00646",
+     "mef": "1.00646",
      "diff": 0.0,
      "esito": "ok"
     }
    ],
    "ok": true
   },
-  "errori": [
-   "foi: download fallito: https://esploradati.istat.it/SDMXWS/rest/data/169_748_DF_DCSP_FOI1B2025_1/M.IT.101.4.00ST?startPeriod=2025-01: <urlopen error [Errno 110] Connection timed out>"
-  ],
-  "ok": false
+  "errori": [],
+  "ok": true
  }
 }
